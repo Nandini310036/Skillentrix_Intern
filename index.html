@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+  <title>Nandini Portfolio</title>
+  <link rel="stylesheet"href="style.css">
+  <link rel="preconnect"href="https://fonts.googleapis.com">
+  <link rel="preconnect"href="https://fonts.gstatic.com"crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"rel="stylesheet">
+</head>
+<body>
+  <button id="toggle_theme">  🌙</button>
+  <header id="home">
+    <div class="hero_section">
+      <div class="hero_text">
+        <h1> Hello, I'm
+          <span>Nandini</span>
+        </h1>
+        <p>
+          Computer Science Engineering Student passionate
+          about Frontend Development and modern technologies.
+        </p>
+        <a href="#contact_me" class="hero_btn"> Contact Me</a>
+</div>
+      <div class="hero_image">
+        <img src="https://cdn-icons-png.flaticon.com/512/6997/6997662.png"alt="student image">
+      </div>
+    </div>
+  </header>
+  <nav>
+    <div class="logo"> Nandini</div>
+    <ul>
+      <li>
+        <a href="#about"> About</a>
+      </li>
+      <li>
+        <a href="#education">Education</a>
+      </li>
+      <li>
+        <a href="#skills">Skills</a>
+      </li>
+      <li>
+        <a href="#projects">Projects</a>
+      </li>
+      <li>
+        <a href="#internships">Internships</a>
+      </li>
+      <li>
+        <a href="#contact_me">Contact</a>
+      </li>
+      <li>
+        <a href="#"id="adminLink">Admin</a>
+      </li>
+    </ul>
+  </nav>
+  <main>
+    <section class="section_block"id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a passionate Computer Science student who enjoys
+        building responsive and user friendly websites.
+        I love learning new technologies and improving my
+        programming skills every day.
+      </p>
+    </section>
+    <section class="section_block"id="education">
+    <h2>Education</h2>
+      <div class="card">
+        <h3> B.Tech CSE</h3>
+        <p>Sri Vasavi Institute Of Engineering & Technology (83.61%)</p>
+        <span> 2023 - 2027</span>
+      </div>
+      <div class="card">
+        <h3>Intermediate MPC</h3>
+        <p>Sri Kumar Junior College (90.9%)</p>
+        <span>2021 - 2023</span>
+      </div>
+      <div class="card">
+        <h3>SSC</h3>
+        <p> A.P Model School (79.3%)</p>
+        <span>2021</span>
+      </div>
+    </section>
+    <section class="section_block"id="skills">
+      <h2> Skills</h2>
+      <div class="skills_container">
+        <div class="skill_card">
+          <h3> Frontend</h3>
+          <p>HTML5</p>
+          <p>CSS3</p>
+          <p>JavaScript (Basics)</p>
+        </div>
+        <div class="skill_card">
+          <h3>Programming</h3>
+          <p>Java</p>
+          <p>DSA</p>
+          <p>Problem Solving</p>
+        </div>
+      </div>
+    </section>
+    <section class="section_block"id="projects">
+      <h2>Projects</h2>
+      <div class="projects_container">
+        <div class="project_card">
+          <h3>Restaurant Website</h3>
+            <p>Designed and developed a responsive restaurant website using HTML and CSS. Created an attractive user interface with sections like home, menu, about, and contact. Focused on clean layout design, navigation, and mobile-friendly styling to improve user experience and frontend development skills.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section_block"id="internships">
+      <h2>Internship</h2>
+      <div class="card">
+        <h3>Web Development Intern - Skillentrix</h3>
+        <p>
+          Gaining practical knowledge and worked on responsive web pages using
+          HTML, CSS and JavaScript.
+        </p>
+        <span>
+          Mar 2026 - Jun 2026
+        </span>
+      </div>
+    </section>
+    <section class="section_block"id="contact_me">
+      <h2>Contact Me</h2>
+      <form id="contactForm">
+        <input type="text"id="name"placeholder="Enter your name"required>
+        <input type="email"id="email"placeholder="Enter your email"required>
+        <small id="emailError"></small>
+        <textarea id="message"placeholder="Enter your message"required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+    <section class="section_block"id="admin-login">
+      <h2>Admin Login</h2>
+      <form id="loginForm">
+         <input type="text"id="username"placeholder="Enter username">
+        <input type="password"id="password"placeholder="Enter password">
+        <button type="submit">Login</button>
+      </form>
+      <div id="user_responses">
+        <h3>User Responses</h3>
+        <div id="responses_container"></div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>Made with ❤ by Nandini</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
